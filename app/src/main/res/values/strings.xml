@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoPilot - Tap &amp; Swipe</string>
+    <string name="accessibility_service_description">AutoPilot - Tap &amp; Swipe uses this accessibility service to execute user-defined gestures (clicks, double taps, long presses, swipes) and automate repetitive screen tasks on your device.</string>
+</resources>

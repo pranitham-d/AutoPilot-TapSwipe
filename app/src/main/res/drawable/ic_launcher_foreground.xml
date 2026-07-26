@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Target Ring -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-22,0a22,22 0 1,1 44,0a22,22 0 1,1 -44,0" />
+    
+    <!-- Pulse Ripple Ring -->
+    <path
+        android:strokeColor="#818CF8"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-30,0a30,30 0 1,1 60,0a30,30 0 1,1 -60,0" />
+
+    <!-- Crosshair ticks -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:pathData="M54,26 L54,36 M54,72 L54,82 M26,54 L36,54 M72,54 L82,54" />
+
+    <!-- Pointer Touch Finger Cursor -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M48,42 L66,58 L57,59 L63,71 L58,73 L52,61 L45,67 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M49,44 L63,57 L56,58 L61,68 L58,69 L53,59 L47,64 Z" />
+
+    <!-- RPA Node Connection Dots -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M32,32m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M76,32m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M76,76m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+</vector>
