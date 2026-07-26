@@ -85,6 +85,13 @@ AutoPilot utilizes two standard Android system permissions:
 
 ---
 
+## 📱 Download APK
+
+> **Latest Version (v1.0):**  
+> **[⬇️ Download AutoPilot TapSwipe APK](https://drive.google.com/file/d/1x0_Q8siCjowHX3kZpIBYS6QWFIA6bbip/view?usp=sharing)**
+
+---
+
 ## 🤝 Contributing & Contact
 
 Contributions, bug reports, and feature requests are welcome!
